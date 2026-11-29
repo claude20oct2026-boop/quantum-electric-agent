@@ -45,7 +45,7 @@ The lesson plan also lists these, but they don't exist yet: `.gitignore`, `.env.
 
 **Enforced by configuration, not just instructions:**
 
-- `.claude/settings.json` denies the Gmail tools that send, reply, forward or trash, for every session in this project. It also pre-approves the lookup tools, the Gmail read/draft/label tools and writes to `outbox/`, so the agent can run unattended.
+- `.claude/settings.json` denies the Gmail tools that send, reply, forward or trash, for every session in this project. Depending on the app, the Gmail connector's tools are named `mcp__claude_ai_Gmail__…` or `mcp__Gmail__…`, so every rule lists both. It also pre-approves the lookup tools, the Gmail read/draft/label tools and writes to `outbox/`, so the agent can run unattended.
 - The agent file gives the agent only the tools it needs.
 - Its guard script, `.claude/hooks/customer_service_guard.py`, runs before each of the agent's tool calls. It limits Bash to the four lookup tools, blocks reading `tests/`, `complaints/` and `data/`, and limits writes to `outbox/`.
 
