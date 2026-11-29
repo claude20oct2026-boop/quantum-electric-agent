@@ -1,0 +1,8 @@
+# Runtime output and local state stay outside version control
+outbox/
+.env
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.pyc
