@@ -53,7 +53,9 @@ The lesson plan also lists these, but they don't exist yet: `.gitignore`, `.env.
 
 The same prompt works locally (Claude Code in this folder) and in a cloud session or scheduled task on the GitHub repository:
 
-> Use the customer-service agent to review new emails in the inbox and prepare draft replies. If that agent isn't available here, read `.claude/agents/customer-service.md` and follow it yourself, using the order-lookup skill.
+> Use the customer-service agent to find new customer emails and prepare draft replies. If that agent isn't available here, read `.claude/agents/customer-service.md` and follow it yourself, using the order-lookup skill.
+
+The agent doesn't rely on a Gmail label. It searches the whole mailbox, except sent mail and threads already labelled `agent-drafted`, and handles only emails from customers.
 
 - **Cloud runs use the repository on GitHub.** Push changes before they take effect there.
 - **Gmail must be connected** to the store's test inbox in whichever environment runs the agent.

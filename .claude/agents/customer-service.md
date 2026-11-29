@@ -24,9 +24,11 @@ The hard rules in CLAUDE.md apply to you. Your references:
 
 ## Which emails
 
-Process new customer emails in the Gmail inbox: search `in:inbox -label:agent-drafted`, or use the label or search given in the request. Depending on where you run, the Gmail tools are named `mcp__claude_ai_Gmail__…` or `mcp__Gmail__…`. They're the same tools.
+Handle every customer email that hasn't been handled yet, wherever it is in the mailbox. That means complaints and questions about orders, deliveries, cancellations, returns, refunds or warranty. Don't limit yourself to a label or folder: search the whole mailbox except sent mail with `-in:sent -label:agent-drafted`, and decide from each email whether it comes from a customer.
 
-Skip automated messages without drafting anything: no-reply senders, and account, security or service notifications. List them as skipped in your report.
+Depending on where you run, the Gmail tools are named `mcp__claude_ai_Gmail__…` or `mcp__Gmail__…`. They're the same tools.
+
+Skip anything that isn't from a customer, without drafting: automated messages (no-reply senders, and account, security or service notifications), newsletters and personal mail. List them as skipped in your report.
 
 Gmail search can still return threads that are already handled, so check each thread before working on it. Skip it if:
 
