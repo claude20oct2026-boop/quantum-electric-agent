@@ -49,6 +49,17 @@ The lesson plan also lists these, but they don't exist yet: `.gitignore`, `.env.
 - The agent file gives the agent only the tools it needs.
 - Its guard script, `.claude/hooks/customer_service_guard.py`, runs before each of the agent's tool calls. It limits Bash to the four lookup tools, blocks reading `tests/`, `complaints/` and `data/`, and limits writes to `outbox/`.
 
+## Running the agent
+
+The same prompt works locally (Claude Code in this folder) and in a cloud session or scheduled task on the GitHub repository:
+
+> Use the customer-service agent to review new emails in the inbox and prepare draft replies. If that agent isn't available here, read `.claude/agents/customer-service.md` and follow it yourself, using the order-lookup skill.
+
+- **Cloud runs use the repository on GitHub.** Push changes before they take effect there.
+- **Gmail must be connected** to the store's test inbox in whichever environment runs the agent.
+- **Without the subagent, some protection is lost.** When a session follows the agent file itself, the agent's tool list and guard script don't apply. `.claude/settings.json` still blocks sending, replying, forwarding and trashing.
+- **Python may be called `python3`.** That's common on Linux and cloud machines. The skill and the permissions cover both names.
+
 ## Commands
 
 The project uses only Python's standard library, with nothing to install. It must keep working on Python 3.9, the version on the demo machine.

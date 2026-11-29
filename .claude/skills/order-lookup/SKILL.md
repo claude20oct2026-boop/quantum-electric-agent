@@ -9,7 +9,7 @@ The four scripts in `tools/` are the only way to read order data. They open `dat
 
 ## Commands
 
-Run them from the project root, one command at a time, without chaining other shell commands. The JSON already says whether the lookup worked (`ok`, `found`), so you don't need the exit code. Add `--compact` to get one-line JSON, which saves tokens.
+Run them from the project root, one command at a time, without chaining other shell commands. The JSON already says whether the lookup worked (`ok`, `found`), so you don't need the exit code. Add `--compact` to get one-line JSON, which saves tokens. If `python` isn't found, which is common on Linux and cloud machines, use `python3` with the same arguments.
 
 | Command | Finds | Accepts |
 |---|---|---|
